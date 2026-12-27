@@ -36,4 +36,73 @@
     <div class="card">
       <h2 style="margin:0 0 12px;font-size:16px;">급등·급락 후보</h2>
       <div id="movers"></div>
+    </div>
+  </div>
 
+  <script>
+    async function triggerRefresh() {
+      const btn = document.getElementById("refreshBtn");
+      const st = document.getElementById("status");
+      btn.disabled = true;
+      st.textContent = "저장소의 최신 data.json 불러오는 중...";
+      try {
+        await init();
+        st.textContent = "최신 데이터 반영 완료";
+      } catch (e) {
+        st.textContent = `오류: ${e.message}`;
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    function renderRows(el, list) {
+      if (!Array.isArray(list) || !list.length) {
+        el.innerHTML = '<div class="muted">데이터 없음</div>';
+        return;
+      }
+      el.innerHTML = list.map(item => {
+        const name = item.name || item.symbol || item.ticker || "종목";
+        const code = item.code || item.symbol || "";
+        const price = item.price ?? item.close ?? "";
+        const chg = Number(item.change_pct ?? item.pct ?? 0);
+        const cls = chg > 0 ? "up" : chg < 0 ? "dn" : "muted";
+        const sign = chg > 0 ? "+" : "";
+        const newsSig = item.news_signal ? `<span class="sig">뉴스:${item.news_signal}</span>` : "";
+        const flowSig = item.flow_signal ? `<span class="flow">${item.flow_signal}</span>` : "";
+        const actSig = item.action_hint ? `<span class="act">${item.action_hint}</span>` : "";
+        const subBits = [
+          item.foreign_tag || "",
+          item.vol_ratio_used ? `거래량배율 ${item.vol_ratio_used}x` : "",
+          item.flow_note || "",
+        ].filter(Boolean).join(" · ");
+        const reason = (item.news_reasons && item.news_reasons[0]) ? item.news_reasons[0] : "";
+        return `
+          <div class="row">
+            <div>
+              <strong>${name}</strong>${flowSig}${actSig}${newsSig} <span class="muted">${code}</span>
+              <div class="muted" style="font-size:12px;margin-top:3px;">${subBits}</div>
+              ${reason ? `<div class="muted" style="font-size:12px;margin-top:2px;">${reason}</div>` : ""}
+            </div>
+            <div class="${cls}">${price} (${sign}${chg}%)</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    async function init() {
+      const t = Date.now();
+      const res = await fetch(`./data.json?t=${t}`, { cache: "no-store" });
+      if (!res.ok) throw new Error(`data.json 로드 실패 (${res.status})`);
+      const data = await res.json();
+      const win = data.news_window ? ` | 뉴스 기준: ${data.news_window.since} ~ ${data.news_window.until}` : "";
+      document.getElementById("meta").textContent = `갱신: ${data.updated_at || data.generated_at || "확인됨"}${win}`;
+      renderRows(document.getElementById("watchlist"), data.watchlist || data.holdings || []);
+      renderRows(document.getElementById("movers"), data.movers || data.candidates || []);
+    }
+
+    init().catch(e => {
+      document.getElementById("status").textContent = `초기화 오류: ${e.message}`;
+    });
+  </script>
+</body>
+</html>
