@@ -1,0 +1,28 @@
+name: Daily Stock Briefing
+
+on:
+  schedule:
+    - cron: '0 23 * * *' # KST 매일 오전 08:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install finance-datareader pandas beautifulsoup4 lxml requests
+      - run: |
+          if [ ! -f catalog.json ]; then python make_catalog.py; fi
+          python make_site.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add catalog.json data.json
+          git diff --staged --quiet || git commit -m "Update daily briefing"
+          git push

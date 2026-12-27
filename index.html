@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>증시 브리핑</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background:#0b0f17; color:#e5e7eb; margin:0; padding:24px; }
+    .top { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-bottom:16px; }
+    button { background:#2563eb; color:#fff; border:0; border-radius:8px; padding:10px 14px; font-weight:600; cursor:pointer; }
+    button:disabled { opacity:.5; cursor:not-allowed; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:16px; }
+    .card { background:#111827; border:1px solid #1f2937; border-radius:12px; padding:16px; }
+    .row { display:flex; justify-content:space-between; gap:12px; padding:10px 0; border-bottom:1px solid #1f2937; }
+    .row:last-child { border-bottom:0; }
+    .up { color:#f87171; }
+    .dn { color:#60a5fa; }
+    .muted { color:#9ca3af; font-size:13px; }
+    .sig { display:inline-block; margin-left:6px; padding:1px 6px; border-radius:6px; font-size:12px; background:#1f2937; color:#f3f4f6; }
+    .flow { display:inline-block; margin-left:4px; padding:1px 6px; border-radius:6px; font-size:12px; background:#312e81; color:#e0e7ff; }
+    .act { display:inline-block; margin-left:4px; padding:1px 6px; border-radius:6px; font-size:12px; background:#065f46; color:#d1fae5; }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <h1 style="margin:0;font-size:22px;">증시 브리핑</h1>
+    <button id="refreshBtn" type="button" onclick="triggerRefresh()">지금 새로고침</button>
+    <span id="status" class="muted">대기 중</span>
+  </div>
+  <div id="meta" class="muted" style="margin-bottom:16px;"></div>
+  <div class="grid">
+    <div class="card">
+      <h2 style="margin:0 0 12px;font-size:16px;">관심 종목</h2>
+      <div id="watchlist"></div>
+    </div>
+    <div class="card">
+      <h2 style="margin:0 0 12px;font-size:16px;">급등·급락 후보</h2>
+      <div id="movers"></div>
+    </div>
+  </div>
+
+  <script>
+    async function triggerRefresh() {
+      const btn = document.getElementById("refreshBtn");
+      const st = document.getElementById("status");
+      btn.disabled = true;
+      st.textContent = "내 PC에서 최신 데이터 다시 계산 중...";
+      try {
+        const res = await fetch("/refresh", { method: "POST" });
+        const out = await res.json().catch(() => ({}));
+        if (!res.ok || !out.ok) throw new Error(out.error || `실패 (${res.status})`);
+        await init();
+        st.textContent = "다시 계산 완료!";
+      } catch (e) {
+        st.textContent = `오류: ${e.message}`;
+      } finally {
+        btn.disabled = false;
+      }
+    }
+
+    function renderRows(el, list) {
+      if (!Array.isArray(list) || !list.length) {
+        el.innerHTML = '<div class="muted">데이터 없음</div>';
+        return;
+      }
+      el.innerHTML = list.map(item => {
+        const name = item.name || item.symbol || item.ticker || "종목";
+        const code = item.code || item.symbol || "";
+        const price = item.price ?? item.close ?? "";
+        const chg = Number(item.change_pct ?? item.pct ?? 0);
+        const cls = chg > 0 ? "up" : chg < 0 ? "dn" : "muted";
+        const sign = chg > 0 ? "+" : "";
+        const newsSig = item.news_signal ? `<span class="sig">뉴스:${item.news_signal}</span>` : "";
+        const flowSig = item.flow_signal ? `<span class="flow">${item.flow_signal}</span>` : "";
+        const actSig = item.action_hint ? `<span class="act">${item.action_hint}</span>` : "";
+        const subBits = [
+          item.foreign_tag || "",
+          item.vol_ratio_used ? `거래량배율 ${item.vol_ratio_used}x` : "",
+          item.flow_note || "",
+        ].filter(Boolean).join(" · ");
+        const reason = (item.news_reasons && item.news_reasons[0]) ? item.news_reasons[0] : "";
+        return `
+          <div class="row">
+            <div>
+              <strong>${name}</strong>${flowSig}${actSig}${newsSig} <span class="muted">${code}</span>
+              <div class="muted" style="font-size:12px;margin-top:3px;">${subBits}</div>
+              ${reason ? `<div class="muted" style="font-size:12px;margin-top:2px;">${reason}</div>` : ""}
+            </div>
+            <div class="${cls}">${price} (${sign}${chg}%)</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    async function init() {
+      const t = Date.now();
+      const res = await fetch(`/data.json?t=${t}`, { cache: "no-store" });
+      if (!res.ok) throw new Error(`data.json 로드 실패 (${res.status})`);
+      const data = await res.json();
+      const win = data.news_window ? ` | 뉴스 기준: ${data.news_window.since} ~ ${data.news_window.until}` : "";
+      document.getElementById("meta").textContent = `갱신: ${data.updated_at || data.generated_at || "확인됨"}${win}`;
+      renderRows(document.getElementById("watchlist"), data.watchlist || data.holdings || []);
+      renderRows(document.getElementById("movers"), data.movers || data.candidates || []);
+    }
+
+    init().catch(e => {
+      document.getElementById("status").textContent = `초기화 오류: ${e.message}`;
+    });
+  </script>
+</body>
+</html>

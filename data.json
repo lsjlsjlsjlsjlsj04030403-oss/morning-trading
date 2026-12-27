@@ -1,0 +1,405 @@
+{
+  "updated_at": "2026-12-28 01:43 KST",
+  "disclaimer": "뉴스·가격 지표 기반 참고용 요약이며 투자 자문이나 수익 보장이 아닙니다.",
+  "direction": {
+    "score": 2,
+    "stance": "중립·혼조(참고)",
+    "summary": "상·하방 재료가 혼재되어 지수보다 실적·수급이 쏠리는 개별 종목 선별이 중요."
+  },
+  "watchlist": [
+    {
+      "code": "005930",
+      "name": "삼성전자",
+      "market": "KOSPI",
+      "close": 183900.0,
+      "change_pct": 0.88,
+      "vol_ratio": 0.73,
+      "signal": "관망·분할 점검(참고)",
+      "news_signal": "관망",
+      "news_score": 0,
+      "news_count": 15,
+      "news_reasons": [
+        "직전 갱신 이후 뚜렷한 호재·악재 기사 없음"
+      ],
+      "foreign_net_1d": -520470.0,
+      "flow_signal": "오르는 척",
+      "action_hint": "추격 매수 보류",
+      "foreign_tag": "외국인 이탈 -520,470주",
+      "vol_ratio_used": 0.73,
+      "flow_note": "API 수급 반영"
+    },
+    {
+      "code": "000660",
+      "name": "SK하이닉스",
+      "market": "KOSPI",
+      "close": 1175000.0,
+      "change_pct": -1.01,
+      "vol_ratio": 1.08,
+      "signal": "관망·분할 점검(참고)",
+      "news_signal": "관망",
+      "news_score": 0,
+      "news_count": 15,
+      "news_reasons": [
+        "직전 갱신 이후 뚜렷한 호재·악재 기사 없음"
+      ],
+      "foreign_net_1d": -125529.0,
+      "flow_signal": "수급 선반영",
+      "action_hint": "분할 관망",
+      "foreign_tag": "외국인 이탈 -125,529주",
+      "vol_ratio_used": 1.08,
+      "flow_note": "API 수급 반영"
+    },
+    {
+      "code": "373220",
+      "name": "LG에너지솔루션",
+      "market": "KOSPI",
+      "close": 338000.0,
+      "change_pct": -3.43,
+      "vol_ratio": 1.11,
+      "signal": "하락 주의·관망(참고)",
+      "news_signal": "관망",
+      "news_score": 0,
+      "news_count": 15,
+      "news_reasons": [
+        "LG화학, LG엔솔 지분 2.5조 추가 유동화…PRS 계약 체결 - 인베스트조선",
+        "LG에너지솔루션 주가 장중 9%대 급락, LG화학 2조5천억 보유지분 처분에 물량 부담 커져 - 비즈니스포스"
+      ],
+      "foreign_net_1d": 37157.0,
+      "flow_signal": "수급 선반영",
+      "action_hint": "분할 관망",
+      "foreign_tag": "외국인 유입 +37,157주",
+      "vol_ratio_used": 1.11,
+      "flow_note": "API 수급 반영"
+    },
+    {
+      "code": "035420",
+      "name": "NAVER",
+      "market": "KOSPI",
+      "close": 158800.0,
+      "change_pct": 0.89,
+      "vol_ratio": 1.17,
+      "signal": "관망·분할 점검(참고)",
+      "news_signal": "관망",
+      "news_score": -1,
+      "news_count": 15,
+      "news_reasons": [
+        "[주식핵심 체크포인트] 급락의 착각, 투자자의 오해 ! (feat, 닉스는 올해 얼마나 올랐나) - 네이버 "
+      ],
+      "foreign_net_1d": 19608.0,
+      "flow_signal": "오르는 척",
+      "action_hint": "추격 매수 보류",
+      "foreign_tag": "외국인 유입 +19,608주",
+      "vol_ratio_used": 1.17,
+      "flow_note": "API 수급 반영"
+    },
+    {
+      "code": "005380",
+      "name": "현대차",
+      "market": "KOSPI",
+      "close": 326000.0,
+      "change_pct": 2.84,
+      "vol_ratio": 1.19,
+      "signal": "관망·분할 점검(참고)",
+      "news_signal": "관망",
+      "news_score": 0,
+      "news_count": 15,
+      "news_reasons": [
+        "직전 갱신 이후 뚜렷한 호재·악재 기사 없음"
+      ],
+      "foreign_net_1d": -14227.0,
+      "flow_signal": "오르는 척",
+      "action_hint": "추격 매수 보류",
+      "foreign_tag": "외국인 이탈 -14,227주",
+      "vol_ratio_used": 1.19,
+      "flow_note": "API 수급 반영"
+    }
+  ],
+  "scanner": [
+    {
+      "code": "0158J0",
+      "name": "제논",
+      "market": "KOSDAQ",
+      "close": 26500.0,
+      "change_pct": 231.25,
+      "tag": "급등 후보(참고)"
+    },
+    {
+      "code": "900100",
+      "name": "파이온엑스",
+      "market": "KOSDAQ",
+      "close": 1131.0,
+      "change_pct": 30.0,
+      "tag": "급등 후보(참고)"
+    },
+    {
+      "code": "123840",
+      "name": "뉴온",
+      "market": "KOSDAQ",
+      "close": 2090.0,
+      "change_pct": 29.73,
+      "tag": "급등 후보(참고)"
+    },
+    {
+      "code": "027360",
+      "name": "아주IB투자",
+      "market": "KOSDAQ",
+      "close": 5130.0,
+      "change_pct": 24.51,
+      "tag": "급등 후보(참고)"
+    },
+    {
+      "code": "090460",
+      "name": "비에이치",
+      "market": "KOSPI",
+      "close": 20050.0,
+      "change_pct": 23.69,
+      "tag": "급등 후보(참고)"
+    },
+    {
+      "code": "328130",
+      "name": "루닛",
+      "market": "KOSDAQ",
+      "close": 14010.0,
+      "change_pct": -23.06,
+      "tag": "급락 주의(참고)"
+    },
+    {
+      "code": "347860",
+      "name": "알체라",
+      "market": "KOSDAQ",
+      "close": 1478.0,
+      "change_pct": 22.96,
+      "tag": "급등 후보(참고)"
+    },
+    {
+      "code": "0015G0",
+      "name": "그린광학",
+      "market": "KOSDAQ",
+      "close": 15790.0,
+      "change_pct": 21.74,
+      "tag": "급등 후보(참고)"
+    },
+    {
+      "code": "078860",
+      "name": "아이오케이이엔엠",
+      "market": "KOSDAQ",
+      "close": 7280.0,
+      "change_pct": 17.42,
+      "tag": "급등 후보(참고)"
+    },
+    {
+      "code": "004920",
+      "name": "씨아이테크",
+      "market": "KOSPI",
+      "close": 5200.0,
+      "change_pct": 16.72,
+      "tag": "급등 후보(참고)"
+    },
+    {
+      "code": "000910",
+      "name": "유니온",
+      "market": "KOSPI",
+      "close": 2885.0,
+      "change_pct": -16.13,
+      "tag": "급락 주의(참고)"
+    },
+    {
+      "code": "393890",
+      "name": "더블유씨피",
+      "market": "KOSDAQ",
+      "close": 3630.0,
+      "change_pct": -15.58,
+      "tag": "급락 주의(참고)"
+    },
+    {
+      "code": "070300",
+      "name": "퀀텀레일",
+      "market": "KOSDAQ",
+      "close": 313.0,
+      "change_pct": -15.18,
+      "tag": "급락 주의(참고)"
+    },
+    {
+      "code": "418620",
+      "name": "E8",
+      "market": "KOSDAQ",
+      "close": 2900.0,
+      "change_pct": 15.08,
+      "tag": "급등 후보(참고)"
+    },
+    {
+      "code": "476040",
+      "name": "오가노이드사이언스",
+      "market": "KOSDAQ",
+      "close": 10160.0,
+      "change_pct": 14.67,
+      "tag": "급등 후보(참고)"
+    },
+    {
+      "code": "377030",
+      "name": "비트맥스",
+      "market": "KOSDAQ",
+      "close": 1809.0,
+      "change_pct": 14.64,
+      "tag": "급등 후보(참고)"
+    },
+    {
+      "code": "098070",
+      "name": "한텍",
+      "market": "KOSDAQ",
+      "close": 18600.0,
+      "change_pct": 14.18,
+      "tag": "급등 후보(참고)"
+    },
+    {
+      "code": "212560",
+      "name": "네오오토",
+      "market": "KOSDAQ",
+      "close": 16380.0,
+      "change_pct": 13.59,
+      "tag": "급등 후보(참고)"
+    },
+    {
+      "code": "011230",
+      "name": "삼화전자",
+      "market": "KOSPI",
+      "close": 1874.0,
+      "change_pct": -13.44,
+      "tag": "급락 주의(참고)"
+    },
+    {
+      "code": "229640",
+      "name": "LS에코에너지",
+      "market": "KOSPI",
+      "close": 44700.0,
+      "change_pct": -13.04,
+      "tag": "급락 주의(참고)"
+    }
+  ],
+  "news": [
+    {
+      "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\" - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81V1d3UDNMdGhHdWVSWGFybDNPanlZenlSNVB0dS1kUkxScG01NXZDUVhYYk81WTVtMGx0ZENGazdSdEg0Zm14M2toYTZiZVQyMVpTM25BUTJLb0nSAWBBVV95cUxQRkVnSUgwdWxXTElsM3BOeUpqc3ozSGsxRF92TUh4OHlTandIeUMwOEFVcU1mY25VTXc2VVJMWlBjeTJSYzNwWEhRVGxURmpHRENZT3BOYklQT1hEX3BGdzg?oc=5",
+      "published": "Sun, 27 Dec 2026 03:00:01 GMT"
+    },
+    {
+      "title": "증시 반등 기대? '빚투' 15거래일 연속 증가 - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82UnRPY0tDVVM0N0ppbU55a3BvdFdxZ0lEdzgyWTNTT0MtV0FhUTVHSFRqM05FeTQ4NEJRVGczUlV3ei1xRW15ak53ajJveTlFV0swMjdWX2J5dGREY2tyemF0QjNyLXRWZVRiZkRqS3NQVjZ3Mzh0MUdn0gF6QVVfeXFMTW5IX0M1NF81anFpVk40emdCU2NZTnJtUVpwckRKb3IyOUtsVlRrNHZYSUgwa0Z2bXBqUEFTc1ZlYmgwM2JUcEZJWDdYY2FRVHdSeW9UdUZJZkpwdTV5TTNlY1RTOUJuYzZ2dTNRXzYtTEY5Q0NOZ3o3Z0E?oc=5",
+      "published": "Sun, 27 Dec 2026 11:12:33 GMT"
+    },
+    {
+      "title": "[2026 결산-금융] 9000선 찍은 증시부터 금융권 해킹까지…격랑 속 금융시장 - 한양경제",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IMUVUTjJzRnNtWmVmUkN1TmlGTndZQVI3M1JyUk5LX1Q0UnJZMjRCNlJhMkQ3VDB2bldPUzJObXlqSkdpOENfbDhQOUVSWDFkNWJzWW5KR0NkRlhZaEpRRnczTGZaeEdMVDJrQUJJT1FBdw?oc=5",
+      "published": "Sun, 27 Dec 2026 09:13:06 GMT"
+    },
+    {
+      "title": "[올해의 금융권 주요 뉴스 ①] 금리 인상기 진입, 기업·가계 이자 부담 커져 - 한국보험신문",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZNWZPV2Z5R0pLeTNEcUJjdUJkY3FSZFRfOE0xZFJLaFoyeEZEQlI1cjlEcXBMMWY4NzBOYkJWV0dRMjhOSVpnLWhnaHZDOVZBcUVvQmlXOGduQjg0UzJNMUFtUlZuZ1pHTkRr0gFvQVVfeXFMUFlrZmMxdkdzRng4T0JDSmNhNThLQjZDTlQzWWFLVzk5UHE0RmtaQnlzU2tPNG16ajlQVktnYk5qRmxsc3RwZnhOVHJhUUFxVlYyXzlGTDJ0VTR4Y3lKRzFKeVBlWEpVUi1WT3JfOVNR?oc=5",
+      "published": "Sun, 27 Dec 2026 15:00:00 GMT"
+    },
+    {
+      "title": "[경제 2026년 결산-부동산·건설]호조세 출발 부동산, 고금리에 매수·분양 꽁꽁 - 경상일보",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VSmJzdURURWVsTnAwdTdfQXFTbktmMDY3TTVfMXhGUDhYNkVXc1VldzVGRlYxLXNKTzZVX2VXQ1RjN01qdlRSV0RHWXRXUkwweUdzOWpIbzhaRmMtMEpISDVqbHp0QjNIREZGbA?oc=5",
+      "published": "Sun, 27 Dec 2026 15:00:00 GMT"
+    },
+    {
+      "title": "[프리즘] \"반도체 온기 언제쯤\"…희비 엇갈린 우리 경제 - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEcUZPYkxQRjZBZGVXRGR2MnJaZ2VIYy1UTjJ2bnM4V1QzTGFudEdHamVtVXJXLVphejR2VWFERU1MamJMdWhCa053MWliNkJ5Q0ltOFlXalhFOFl4SmxwMjNybDNZY1U?oc=5",
+      "published": "Sun, 27 Dec 2026 03:31:00 GMT"
+    },
+    {
+      "title": "日 증권경제연구소 이사장 “韓도 워런 버핏식 투자 유입돼야” - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Ha3ZZa3RXdmhoaDFTRG5TTjNOSFRielFtQUNXRmZUb2xrUnRsZENaSzNibXBXejcyU0tVdzZQX1FFWmRXejNEMWtHb0VFc0xtOFE?oc=5",
+      "published": "Sun, 27 Dec 2026 06:44:30 GMT"
+    },
+    {
+      "title": "한은, 내년 기준금리 물가·성장·금융안정 종합 고려 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBT2xTTVZpQzZMMG9PQXpOZl83RlpRN3diUlZSaGR4RzVOdE1WUzFWU2R2REptS0d1Sm1DdUViSmJRLWxId05SYnF2RTItQQ?oc=5",
+      "published": "Sun, 27 Dec 2026 08:15:04 GMT"
+    },
+    {
+      "title": "“기준금리 0.75%포인트 오르면, 자영업자 年이자 5.8조 늘어” - 동아일보",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxVHMwNk1IZG9ELUppLVNkREdRNXluWXJhandlZUxYX2k1SUV3Q01wcEU2LVJIeGxUTlloUkp3WVYxOVlWeHBWTXIxWTJzdHVLUDh4NXdMa1FGUVgwUGZieVNtZkc3N21PczY0a0M3emNBNTBGdlHSAWZBVV95cUxNQVZENzc2UjA1Y1lFcktCOHZjVU1WTTNfeHdCRm5PTVFwNXdTb3Byc2dvVnNXUmhJcUJMd19CQjN6WEFOSGNWbEpQOVJvUVE5eDNobG9IQ2VuX1JUdWxzeWdXY0hnS0E?oc=5",
+      "published": "Sun, 27 Dec 2026 09:27:00 GMT"
+    },
+    {
+      "title": "2027년에도 긴축 무게…기준금리 얼마나 오를까 - 비즈워치",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41LXlldnBVaTBKczA3ekVzcFd4S3l0MXRRbTBDZGhPVERBMl9BbkROdGtUSkVKMHVuYWMtdzVyVVpjclhjWUQxbGZFN3E3VVhidldvMENJUHI3Vm44MC1uRkVyUGFNTUwtX09B?oc=5",
+      "published": "Sun, 27 Dec 2026 03:00:02 GMT"
+    },
+    {
+      "title": "한은 “내년 물가 뛰고 성장세 견조”…금리 방향엔 원칙론만 - 국제신문",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOVVJZ3c5VmpaX3piOU5ia2xNb3Z2NklabHYwOTlFWllLbmNoLU9xYWg2Z0hRc2lmQl9iX0JZOEUyY3dmUkJ2UnhSdDV5Si03WFRIN3J4Q2ZKamRWdU9MbkI0MmJrSndqUW5ZczhLQzhEcGZNek1pZzhBN2piSnJ6eTExZzFOSms4M2h4LUYyLTFMY1U?oc=5",
+      "published": "Sun, 27 Dec 2026 09:55:00 GMT"
+    },
+    {
+      "title": "[경제산책] 세입자들은 왜 더 힘들어지는가? - 농민신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xRUJnV1pJLVdIb3BNXzlJanBjVGVOMEgyaVhaMF9uZGVDdU5ma1RGSmVnTGg4YnUxY3EydTNkMW0wTzhvaE5TV0pEak9UVE9aUUotWjliMktVQQ?oc=5",
+      "published": "Sun, 27 Dec 2026 15:00:00 GMT"
+    },
+    {
+      "title": "[2027 경제전망] ① 한국 경제 3.4∼4.0% 성장…AI·금리가 변수 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qY2NTWmR2QlpOVlkxYU9pS3FFT2ZCNm85RmVLWG1OOF9iWDBGSC1jcTJ1dUhlOFFXRGFtYTBPaUYxRFRaX1kxSlJWUGdEbmZDZ0o1RTBvZWlsYjTSAWBBVV95cUxNYVg2VFdoank1OGNLNFdUdmluelFYVGxwVXJlLVoxeGV4OEJUWllwaE1mdmRWdnQ1eXV0RmNFaVVKUGx3RVlpOXFPdzQ0MDdKR1FfWjhxbDFnZWE0dUUxSHY?oc=5",
+      "published": "Sat, 26 Dec 2026 20:47:01 GMT"
+    },
+    {
+      "title": "IMA 1년, 금리 상승에 흥행 주춤…내년 성장도 안갯속 - 전자신문",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94Zm5KU2lycHR2SV9kc3l2TWtxR1JWWlFYR2xONG5td0JKemZTMk9uS1QxNWpBemVMUVFHbjV0VEh4VGVCZ0QwM1VGYkV5UQ?oc=5",
+      "published": "Sun, 27 Dec 2026 00:54:03 GMT"
+    },
+    {
+      "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\" - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsTHh2QjQ4QmVZcWtvX2J1MllnMk1uZjRvYXd3SzhEUmUzZWxYUlJueHEwX2xfYkIyUzZ2U3pNVk4xZ0tGZjNvaFUwOXNiZjgtLXM0WFAxQmRWOVHSAWBBVV95cUxNNkJQd0Q4N3NjUnkwenFBbTJvWmoxZVlZWVBqTF9vdlpCalh3Qno5NHpweGhfY0VpQzgxZlR3ZUI2ZWRJeVZETV94ZGc1aExyd1lmbWNUUXQ1VkI4Tjh4TlQ?oc=5",
+      "published": "Sat, 26 Dec 2026 20:47:05 GMT"
+    },
+    {
+      "title": "[2026 증시 결산] ① 산 높고 골도 깊었다…천당·지옥 오간 코스피 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VYy16TWFMMTdqczFMejVaN0plWVpZYkZsSzlVMGdGODVfRW5IRE1nNHUtTmpNVkFoVDdGbENtdFlpV1BzZEpTTWZEVk1odWJNTnlSZ1dWcEJZLW_SAWBBVV95cUxOUGtLSGJMLWVWYmRVZzNfMjZmS0poTkJCdnp0X2lRLS1RYS1qZlprcTlySzQ5MUdYb044emNPTGlsbWFCUExJREJILUtTNDdMaEtPYzhfa3VCdVQ5XzJWMEc?oc=5",
+      "published": "Sat, 26 Dec 2026 22:02:02 GMT"
+    },
+    {
+      "title": "자영업자 빚 1천100조 육박…금리 0.25%p 오르면 이자 1.9조↑ - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQWWhkZVpSTjYwWnVhZlVUVmEyb0JMa0NTWTNGM3RjZjFiZkp0QzFoQ2hSNXpRTHFZOHBVSUNITmhnRDdYUHlVWXItMnRwNlpZUXdJdW1MNGJMMmPSAWBBVV95cUxQYlBRTjlMNEo5Q3ZhQ0lpSlFDT2poa2VyWWd4dU5vcFJxY3NEWGRQQzNUY3EydlJyN0xWdGc1OG9EYUVqRWpBcWlDMkt4aGlvQ044WDM0Ml9PS2dMX0lnank?oc=5",
+      "published": "Sat, 26 Dec 2026 21:33:00 GMT"
+    },
+    {
+      "title": "[그래픽] 2027 한국 경제 전망 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXdHowX21WWE9DbWt3TDZwYXR4ZW1WQkhQSFZrR1VITW1TWktEY1J6ZFpscWM2ZmtYVGlrYWtzTEh1ZmlsU0VEcFl6d3BaQU9UZlRSdElUQlA2VDjSAWBBVV95cUxOS09YaXJIRDZvRTNydEJIWkV6bklOVHpoYktIRktQamx5YVNiZ0szUHFCM1dnV04yY0s2NWpUUXVsaDZLanFhVkwwb2JVMXo0VlNFMmdZXzhMUVgxMkNNdTU?oc=5",
+      "published": "Sun, 27 Dec 2026 05:08:22 GMT"
+    },
+    {
+      "title": "[2027 경제전망] ③ 반도체 호황에도 청년 고용 한파…고금리 부담 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZYnhBWXJNM0s4QXdiUFhXTFlkSlNZRjlfYS1PQTE1ZjI2NDhvaW93cm9QOU5Rbml0VW5WTlYwZTRHVnd2LWFaRVhvVHZqTmVfaW9ZS3g5SHBCNjjSAWBBVV95cUxQcjdVVXlvTG9MSXl2TVNqak5KT1piVVB1SEZvS0JCWk1sZ1JURGo2VjE0VVhpZVZxSmJxRS00Mi1FczhzMzVwdUlvN29MVDczTVBhUTU1dHBDTy0yMFM4Qm0?oc=5",
+      "published": "Sat, 26 Dec 2026 20:47:03 GMT"
+    },
+    {
+      "title": "이형일, 경제현안간담회서 양극화 대응·재정집행 관리계획 논의 - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSazE1anpWa1czQWRrVVpJSS1wVFptdE5VSnpEOVRLNTZyMVl3MVNvYU1LRDYyYXF0OHQxaFZLM3pjcERsNzBpYWNMTlg0dXVfa0pHRnI1ZHRLXzVIRUVHUFd5QmhoUHZUazlhQWZ5Nmw?oc=5",
+      "published": "Sun, 27 Dec 2026 12:11:35 GMT"
+    },
+    {
+      "title": "상반기엔 자녀 주식계좌 '열풍'…하반기 증시 꺾이자 개설 66.5% 급감 - 전남일보|진일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IMUs1WHItZVZWZEt5ZFB2UGEyeC1zTkFrZjFrUjZ5c1YxcnlwWGRFQVFpUHV1Z00tem9KVmN2RzdBN1o5OVhENHkzcnJoR2d5MlJiOThNVXpiUmhucDhNTlViUmNteW9rQ3p1TV9DZw?oc=5",
+      "published": "Sun, 27 Dec 2026 06:31:39 GMT"
+    },
+    {
+      "title": "코스피 1월 강세 조건은?...\"美 빅테크 부채 부담, 금리 인상 우려 완화\" - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaWRFQ1AtSHBIWGhHaFN5ZnZ2b3Jjd0gyZkJYSUlRTmMxa0t6aVRtMXNwQnh3STdEck9OanltNk9Ka2otS1YyOV9GX2lkNFNLY0U5RDVvbWJuMDl6OVg3dzVhckNVa2N0bnpXc2ZCWURTNHNCMGZweWIySGo1UEliVw?oc=5",
+      "published": "Sun, 27 Dec 2026 01:08:00 GMT"
+    },
+    {
+      "title": "한은, 2029년 경제전망 발표 시점 8월로 앞당긴다 - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QZkN0R2tvZURzanJkcVNhYWN3WVZtZ0NKUm9ROGVaWVo2NnpHb19VUTZIUnNhLXR3QTJjVGJYWW1ST1A3WUJMcXc0Qk5IQzVVOFFvVXE0aW9HNWJ6REh2Z1F6RmRqbnVJdGtGekNJWU0?oc=5",
+      "published": "Sun, 27 Dec 2026 03:00:28 GMT"
+    },
+    {
+      "title": "이형일 부총리, 경제현안간담회서 양극화 대응 추진방향 논의 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VUWptVXhYbXJSaGZWNVJmQjF2UGxoREw1aUN5dnFBaGExYlo5UEZ2MllST1lIMjRXOGtVd0hsc044ZDRBazlPOGtSWDQ4T08zQ1E?oc=5",
+      "published": "Sun, 27 Dec 2026 12:36:50 GMT"
+    }
+  ],
+  "news_window": {
+    "since": "2026-12-28T01:17:33.881958+09:00",
+    "until": "2026-12-28T01:43:31.201487+09:00"
+  }
+}
