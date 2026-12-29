@@ -1,56 +1,56 @@
 {
-  "updated_at": "2026-12-29 08:28 KST",
+  "updated_at": "2026-12-30 08:22 KST",
   "disclaimer": "뉴스·가격 지표 기반 참고용 요약이며 투자 자문이나 수익 보장이 아닙니다.",
   "direction": {
-    "score": -10,
-    "stance": "방어적 관망(참고)",
-    "summary": "변동성·긴축·지정학 우려가 우세해 추격 매수보다 현금 비중·손절 기준 점검이 우선."
+    "score": -2,
+    "stance": "중립·혼조(참고)",
+    "summary": "상·하방 재료가 혼재되어 지수보다 실적·수급이 쏠리는 개별 종목 선별이 중요."
   },
   "watchlist": [
     {
       "code": "005930",
       "name": "삼성전자",
       "market": "KOSPI",
-      "close": 179100.0,
-      "change_pct": -2.61,
-      "vol_ratio": 1.53,
-      "signal": "하락 주의·관망(참고)"
+      "close": 180400.0,
+      "change_pct": 0.73,
+      "vol_ratio": 0.73,
+      "signal": "관망·분할 점검(참고)"
     },
     {
       "code": "000660",
       "name": "SK하이닉스",
       "market": "KOSPI",
-      "close": 1119000.0,
-      "change_pct": -4.77,
-      "vol_ratio": 1.51,
-      "signal": "하락 주의·관망(참고)"
+      "close": 1156000.0,
+      "change_pct": 3.31,
+      "vol_ratio": 0.78,
+      "signal": "관망·분할 점검(참고)"
     },
     {
       "code": "373220",
       "name": "LG에너지솔루션",
       "market": "KOSPI",
-      "close": 340000.0,
-      "change_pct": 0.59,
-      "vol_ratio": 0.76,
+      "close": 352500.0,
+      "change_pct": 3.68,
+      "vol_ratio": 1.16,
       "signal": "관망·분할 점검(참고)"
     },
     {
       "code": "035420",
       "name": "NAVER",
       "market": "KOSPI",
-      "close": 154000.0,
-      "change_pct": -3.02,
-      "vol_ratio": 0.87,
-      "signal": "하락 주의·관망(참고)"
+      "close": 157400.0,
+      "change_pct": 2.21,
+      "vol_ratio": 1.09,
+      "signal": "관망·분할 점검(참고)"
     },
     {
       "code": "005380",
       "name": "현대차",
       "market": "KOSPI",
-      "close": 307500.0,
-      "change_pct": -5.67,
-      "vol_ratio": 0.72,
-      "signal": "하락 주의·관망(참고)"
+      "close": 315500.0,
+      "change_pct": 2.6,
+      "vol_ratio": 0.67,
+      "signal": "관망·분할 점검(참고)"
     }
   ],
   "scanner": [
@@ -217,124 +217,124 @@
   ],
   "news": [
     {
-      "title": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합) - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00d21pcWNURk11NDVfdVhkSkx5UkRHOVlqSWNfTGd2U0w5XzVmcVNRNVZIS0cxUzY1YUlfdmVvRDZOMlliWmI5N1o3ZEgzMjNEOFdubFhKSlhPTXfSAWBBVV95cUxPUXhfdTRMaXlNckhycDF5bmszSVFqYkMycDRzOFVERldwWmZ2NW9ISmdUODVsV3EyQ0daaTFWZEx0c25ZZlBqNlpxeWdxdEE2TDhDR0dlV0VCSHZpQVV6b2c?oc=5",
-      "published": "Mon, 28 Dec 2026 22:14:29 GMT"
+      "title": "[뉴욕증시] 산타 랠리 식힌 AI 규제·5%대 금리…3대 지수 이틀째 하락 - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15bnNIVHU5MktselY4YUhULXlrUVdhbk9OYy04WWNySXFmdFVROV8tSlVyQm5uNnNUZnFPS1ZHZHhWeC1JMTBjZHRPZFVCUHZKWWZvMmZsQTZZXzk0LUR5ZVFxYmNFQjQ0LXQzQThhdEU?oc=5",
+      "published": "Tue, 29 Dec 2026 21:38:58 GMT"
     },
     {
-      "title": "[3분증시] 뉴욕증시, 반도체 규제와 쿠바 공습에 하락 - 연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42dVhtQlNwejlFdGhXdFQ4M3E0YTVMTHA5YWFhNmp4MWlqRjE0Y0ROY2ktaWRNWHZXRnl0NlBKYmdMdHBMNkV0bjA0VFFJYlFUVEttNjdmMmxBQl9aV2ZJWWR6V1RyWVk?oc=5",
-      "published": "Mon, 28 Dec 2026 23:02:00 GMT"
+      "title": "美 국채금리 상승·기술주 약세…나스닥 0.6%↓ - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpRUgxU1FubWVrV3Y2LThFdTdELUxGdEl4ZjZtdzlMenFqR1U3dml0bWpOZEcwWFF2MkFnVDRNWjFHbEwza1pIUGVYNV9vSURxaW1JekV1R0JIQ1HSAWBBVV95cUxOVFdaeWJ1TkZXc2UyYzRRNG5DZW10MHBwM3h4VE9WdTZQRl9rNzE5bm9USWZYYXl1UG92QUpfcTFSX2xPaDF2bWRMWmdKOXNxYzNLS1pMZE93MUtlVnIzekM?oc=5",
+      "published": "Tue, 29 Dec 2026 21:18:42 GMT"
     },
     {
-      "title": "뉴욕증시, 미국 쿠바 공습 여파에 하락 마감 - KBS 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83YWxWa2ttN0Qwc1kwQm4xWUVNLTVNRTNPYk1zQWtEYWlJYktxX2lONm5uUDkwSDFzMnkwMWE2RVVJTkgtLThLaWhkVGJnbHpmb3Z4NjlXOFUzdzhPdERCdWU2NlZ2Zw?oc=5",
-      "published": "Mon, 28 Dec 2026 21:35:00 GMT"
+      "title": "[글로벌증시] 뉴욕증시 이틀째 하락…구글 AI 코드 유출 - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DMThNYjZkMV96d0ZwS09FZWNrcEo4aHYzWmY1VHBuWFpLSW9lWVRRRkg2MG1HeWFhNTk4MktJQ0liV0w4R3M3b0w4ZUFCS3NJY1NqaWFzcGJsdWFJbTRlQUVNRXNlZEU?oc=5",
+      "published": "Tue, 29 Dec 2026 21:55:00 GMT"
     },
     {
-      "title": "[고현곤 칼럼] 금리 올리며 재정지출 늘리면 벌어지는 일 - 중앙일보",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qQVhEdTNfUzRBZWdpRkljVFlNT1VKbFlIWmRsNzZqMlc5RVA2dTQyWlJUYXo0Z1ByT3FsMUZRaHY3b1hYcUd6ZUNwRC1vSWlfSklQRnBn?oc=5",
-      "published": "Mon, 28 Dec 2026 15:20:00 GMT"
+      "title": "이 대통령 \"행정·공공기관 이전, 지방 경제·산업 기반 구축에 정부 역량 총집중\" - 대한민국 정책브리핑",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ3pRYkdQTFVyTVRzNDZDUXVwVlRybnVrT2hic0g1WWw1R005cGx0UDh5bncyTjJscVpWYVhnZTZxY1dxLTNQVC1CVmV4WlctVGZyTVBoQzNZSXdwTWlIR2dRV1RxV0ZPZnRfUkNhc1ZPY3RVOTQtZkVXR2pBZVpNTnI3VElDbDZLRFE?oc=5",
+      "published": "Tue, 29 Dec 2026 20:00:34 GMT"
     },
     {
-      "title": "뉴욕증시, 기술주 약세·미국 쿠바 공습 여파에 하락 - MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JakFpclJxRFpaX0dvUWhPSWxCaEJfeVRWeWdvRU1GRUVydEhwTl91RUpVdXdpMTlxcWFvR3gwdnRpLTBMMVhpbEFzb2NoREh3c1JvRGNzQnEzeXg1bTBUSElwME1UOVgxamJlXzBJQV91YkQ3Y0HSAXZBVV95cUxNUmdpc0l0NGJ3cGNHU2RXbXJ4dU9QNXhzTTdXSmtXZ1g0R3FyNmJGdzFYNFk5TGtzbVlBMGVnNG03elFPb2tna21BMnZoTkRSYlhNUzNLNVU3a1VfeFRQYjRFejctT0d5VkFIWkpTM2xGVFVodTlB?oc=5",
-      "published": "Mon, 28 Dec 2026 21:54:41 GMT"
+      "title": "미국 국채금리 상승·기술주 약세‥3대 지수 동반 하락 - MBC 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlS0ZvZ0p6ZHh0LUwwSlRmSWJQb1cxMTdwNlhuNzJ4a0liS3F4eU1ZY0FhM2l3a2NjOGlac0pMMG1kWlRVOWtEY0dkbTRZMG56ZVZqRnlVWkpKM1lhcnpmQ1c1ZHhTd3M2eTBSTF80UFRFUjJEVThDREl6d9IBe0FVX3lxTFAxR29oSlhNaF9XTG82QlRsR0ZNbzhHV0NyWHlvUndaNXh0MVhkNnBMMF9TR0RDWlgwR1ZxVE11dlh5ZGFnRm5KS2NCLWtDQ21EcUNDVy05WU81dnQtRGI2ei0xbjduYXpTMHZVLXRURFM0MFhraDE4RkhLQQ?oc=5",
+      "published": "Tue, 29 Dec 2026 22:43:16 GMT"
     },
     {
-      "title": "[뉴욕증시] 산타 가는 길에 칩 규제·쿠바 돌부리…3대 지수 하락 - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tQ2NXemVwcnhjZzRoTDY2ZngyMl9rcXg4b1BGNEVDVE5rWk1JcWN0djljR1djRHVoMTNlclN6aXFtQnVGM2syR3A1TVZkSjFTNUxBclFLRlpnN2hoQVd0b3VrYlpuMy1DaUV0Y3pWNEY?oc=5",
-      "published": "Mon, 28 Dec 2026 21:33:36 GMT"
+      "title": "수출·증시 영향은 제한적…영향 장기화는 ‘우려’ - KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95cDNSRVdWWHh2OFF4UUxIWDhMTDkzRFZpdlVYY0VuOGNGMXdzSFhueXVVa3VDNHFXb3pNWERVU2hPdkY1WTBWTldmanFEVFA0NFREa0FlaUJ1ZGZNVkswMlFYMURMQQ?oc=5",
+      "published": "Tue, 29 Dec 2026 12:17:00 GMT"
     },
     {
-      "title": "골드만 \"연준, 예상보다 덜 매파적…내년 금리인상 1회\" - KB Think",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iNDNUVWhDN0pKRks1cFhiUGRVTWYtLVZtYnhhNXRPTVlsSXZzVFNSczZNMHVLOGZxMG1CT0dra212U0U4QUNEbE5TRFJ1cXluVEk5ZTNKeWpEV3FGRXlJOVRMOUk2bGFGYVNsZ3lCWXlpdw?oc=5",
-      "published": "Mon, 28 Dec 2026 22:49:32 GMT"
+      "title": "뉴욕증시 이틀째 하락…미 국채 5%대에 기술주 약세 - 경북매일",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IV2I5a3BCY2dySjlkUW10S3pmaGdmWUlSOWNQMG5YVnI0aVpMejN3SEZZM0pDZGZacVVpOWtQY0dsMFVCVHNYd0Vhb280NXFzSXBxUHNtZklmZw?oc=5",
+      "published": "Tue, 29 Dec 2026 21:45:00 GMT"
     },
     {
-      "title": "北, \"과학기술부문, 경제·인민생활 문제 해결\" 강조 - SPN 서울평양뉴스",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9URHJlTmdyYkx0ZDhvb0MtWEpJUWJqbEljOUNBZ3Y4UTRnVmloRFlVYkN6VFh3SHVBaTBHWWhhbnEwaFlIVTRIQ3E0OXZfN0EtVUhSMVlTLU9EbHdHOGg4X0ozRUk1UGEtQkow?oc=5",
-      "published": "Mon, 28 Dec 2026 22:48:28 GMT"
+      "title": "美증시 덮친 S&P 데드크로스…흔들리는 산타랠리 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82NlE5X24wWXJHY3lxN0RlUGYtRkFjY1ZLTmZkYlZTU2J0dDg5VEJab3NrME05MHhSR2o4bTd2SENIdGdxMEZiSDl5M19xT3ZBQnc?oc=5",
+      "published": "Tue, 29 Dec 2026 22:07:53 GMT"
     },
     {
-      "title": "[N2 모닝 경제 브리핑-12월 29일] 美 증시, 쿠바 공습·반도체 수출규제 우려에 3대 지수 하락…나스닥 0.38%↓ - 뉴스투데이",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LcjM4US05WFgzQnc3bVJOOWRVeDFQUHg1RzMwNWF6YURUT21mSDhkWWw5SXVlRU5GOG1tbjBhNTJzb1ItQ1ZCU1lfbUlmVmxWVEZDdmVEa3hyaGRibmc?oc=5",
-      "published": "Mon, 28 Dec 2026 22:08:31 GMT"
+      "title": "[채권/외환] 美 국채금리 연중 최고치 근접…달러, 유로 대비 22개월래 최고 - 뉴스핌",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hRHFvZlBQNF9QQkFkeFZYSkJ3Zkc4WU9lY3hlX1gtdjdHVVJrTEVwc2RwRU4zZUNWc3FzbDJLb25uUVRMWkZEM1NkR1ppellhYzRnek1jZTZuTnFM?oc=5",
+      "published": "Tue, 29 Dec 2026 22:22:00 GMT"
     },
     {
-      "title": "내년엔 4500피? 7800피? … ‘위대한 투자자’ 7인의 증시 대예측 - 매일경제",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vOUtNSS0tVk1QVUI1bnFndVk4SjJoVS1FdmhqU3lmdjBBMUExUkpsX09mekVpNDdSbkMxVUhkZ0lpVGtGanQxbGRNTFpZQ3NTbkE?oc=5",
-      "published": "Mon, 28 Dec 2026 20:00:00 GMT"
+      "title": "AI 규제·금리 상승에 일제 하락…반도체지수 1.94%↓ [뉴욕증시 브리핑] - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpczlTSHNXZ0t4OTdXblBSMDdnVmNMSERJWWVsaFpMY1lmYVpTZ2hSanJBcU13czJET0lpbFI0RmpCOXB3WjVnbWV5TFlPd2M1MG4zRTE4VWJuZw?oc=5",
+      "published": "Tue, 29 Dec 2026 22:15:49 GMT"
     },
     {
-      "title": "뉴욕증시, 기술주 약세·美쿠바 공습여파에 하락…나스닥 0.4%↓ - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15bzJmb180eFB5eG56d0xzclQwVEpCYmM4MGw3MWliWlVDWks0NzA1NDhaRGt0MDNXRE5hLTVvY28wWUw4bnJvaGRNUl9nYVZUWDlFYXB4NE9GTU3SAWBBVV95cUxQUWM0cUdRSWlzOGZNRFpibDVJckx0Ym5VcUg0Q1o1cDNmN1ZkaWl0LUlESHg0NDBRYVoxakZtT25JcEZjMzlRYVFVTWw1bnNZaUd4QnQyVVRiOHZhWWViU0o?oc=5",
-      "published": "Mon, 28 Dec 2026 21:18:22 GMT"
+      "title": "쿠바 경제 70% 쥔 비밀조직…트럼프, 정권 무너뜨려도 안 끝난다 - JTBC",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYQUtvU21FbGw5c28wT0VxLTJGblI3amJXR19VV2l6TloxZ3hQSUNoVjlFcFl5WXd5cVptanVlb2U0OHV5NnRGT0ZpRTdTNUxkTHB3dg?oc=5",
+      "published": "Tue, 29 Dec 2026 10:47:00 GMT"
     },
     {
-      "title": "[글로벌증시] 뉴욕 증시, 일제히 하락…’쿠바 공습’ 영향 - 연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZcHhURkM0ZGREOEYyeEFZVHNuUHUyU0NWM0VERkVseXFyb0hvUFpuSTF2c1JMY092VXRId0I1X1ZfZm40bWx1cE1mT25aZ195TV9HNDNnN1hydXlISXJkRHFySzNTeDg?oc=5",
-      "published": "Mon, 28 Dec 2026 21:47:00 GMT"
+      "title": "2026 전남광주 경제 10대 뉴스〉 반도체·해상풍력 뜨고 주택·석유화학·유통은 흔들 - 전남일보|진일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5USFZNYjAwMS1OQW1faGlVeTY4anQwUHdzVnlPVjFGdmxCSExweGpoRTZVUzdtRmp4bDMtbHlGTDRBbUcyd3pibEcwU0xGR3dRMWVuRzZBQUhpc3JmY3BlcnR4bDg4eGV6UmV4TTZHVQ?oc=5",
+      "published": "Tue, 29 Dec 2026 16:00:00 GMT"
     },
     {
-      "title": "뉴욕증시, 기술주 약세·쿠바 공습 여파에 하락 - MBC 뉴스",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16Tms0ZTh6Ri13NWhqdVBPY19LZEJBeU44ZjFOWmdrQUF3T1VOX044eVA5MVlPOUpxRkxjYzdCNEhjOUpjMGdVQVFDc084VUxqWXdIOFVPa3NzOFYtcFhObklSSTdpQnJfbng4VWI0M2FyY2hiZTM2cEg1UdIBe0FVX3lxTE1MeUc2SWRVLXdZelZuUWpTcVUwcVQ5akVYcnVfbjZSOXh1TlVGMnpPMlRoc2l1b2ppdVZST09CaTU4d1FNRkVNVnlCc3lia3ZrWXQ1OWpaWHptX2diOWs5V1NIamNvMVVwaHBXdWo4bk41cFhvV05lTGw2UQ?oc=5",
-      "published": "Mon, 28 Dec 2026 22:42:17 GMT"
+      "title": "고성군 평화경제특구 첫 지정 앞두고 기대감 고조 - 강원일보",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9URHNuaDFfRjJ5Ykd3VWt3STJOdTF3bTkxemVHRVAtcHRNLWVXTjZ4cWlaczVJUFVCMG5LcXhWYmwwM3FKSEc5T1dGemEteG9GaUlFLUFqYl9zY2s?oc=5",
+      "published": "Tue, 29 Dec 2026 15:27:00 GMT"
     },
     {
-      "title": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락 - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LT1RpWXBjWlYwRUVrZEgxVTNZYklxWk5WbUdtYVZER0pIRXhpa1M3SVd2NVh5MHJtb2EtZk95dlNNMU1raTJKLWRENUpkRGtoRUJRN0lUSzlLakFiRnFYa1dkMzRTTEVDOXRNNUNxLUw?oc=5",
-      "published": "Mon, 28 Dec 2026 10:37:37 GMT"
+      "title": "[3분증시] 뉴욕증시, 반도체·기술주 약세에 하락 - 연합뉴스 한민족센터",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGNEpTVlVPVkJwMmtnQzZtTHRVRUdqWDZINkRTOWl1VzNhbGYtc1dkQk9DcmU2MzRjVHNnMFkyejE1a1B2ZFByMl9FekZwcTVkT1BKZzhMQ0R3TTBpcnBmMUdiUnhRdy1lYkRJS2NHeW5teXp6?oc=5",
+      "published": "Tue, 29 Dec 2026 22:55:38 GMT"
     },
     {
-      "title": "[美 쿠바 공격] 이란과 다르다…글로벌 경제 영향은 제한적 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLbFpmbW85OFJ5UG5sYTZMNmZYWkF0TkY5eWR4MG5mMlZUVWUzd0s5RDZUZ0ttRFF0XzZJQ1BySXdod3VTUEJQUzEzQ3YxZ2IyNjBEQzFWMjk2MlHSAWBBVV95cUxOME45MHprOEg1aHZ1TV9LTjFoWXNlQkVkVU5hLVFHSFByUlE5cGRSSE55V1d1VW1rR0gtYXJ2ZVVVQUhlX29jY1lXSGFzNWhIRS1nREdhMXlsWm1UOUFpRjY?oc=5",
-      "published": "Mon, 28 Dec 2026 12:09:08 GMT"
+      "title": "[신년인터뷰] 김태석 부산 사하구청장 \"스마트산단 전환으로 지역경제 활력\" - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yR3RMT1hadjBqR2F5TEZ2UlQzQlFyd1k5emNWM0xYM0R6VFlvb2hsVUV1YnBDVFNZaHNOLTVjdVhMRjZIX29rRWRvQmsxcHFjUFNiV0hLV0k2ZjjSAWBBVV95cUxOTjNTWTdEWFBiTjRyNXRyWkQ5eUgxVC1UT2xoZFVVdER5UlB2N3BpX2gyalRrT3VYdXdrdE1qeE1HX2FCVXgzdklXTmxFT1U0R3kyZm03WWM4QTFBM0JiN2g?oc=5",
+      "published": "Tue, 29 Dec 2026 22:10:13 GMT"
     },
     {
-      "title": "심상찮은 채권시장 신호…\"中 경제, 자유낙하로 추락\" - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04ZFNqeGlQbnhXY0VkWE4ySG50SFlkbW5HV0toemJvVU1wd3k2aE9TWFY5Qk83ZnItSjB1aGNCWVplVkdEdENDV2hGcWRRRkoyTGw5ZFV6QXVHeU9zVS1MUFdvSG9LRDlMRlFsRzNWR1Q?oc=5",
-      "published": "Mon, 28 Dec 2026 03:44:07 GMT"
+      "title": "[시사플랫폼] “올해 증시 구조적 한계점 확인…내년 증시 최대변수는 ‘금리 인상’” - KBS 뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFLXJUdDJYOFBERTBHcmhSWDNIckRxOVg3NnJMQXdEUDhjbEVaM1FTeTBwUmZqVl9Od1hPeUFOMkZkQWpMOVd5Zm1OQTdPbklLXzJHNnNPazFOLUtjSldFLWJwSXRzQQ?oc=5",
+      "published": "Tue, 29 Dec 2026 03:51:00 GMT"
     },
     {
-      "title": "[도쿄증시-마감] 연말 거래 부진 속 혼조…반도체·소매주 약세 - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UdEtHNTNuSG4tZzNCZENzY0o3SUhxU0hfc1R1UXBaZFdhMnUtdDdSaHFZeFBSbFcxZzZkWmRxNVByVWVNMGpSY0JVbHdpLVhfWXVSZjJIaEVMb1NMQThwWDA5VlFEZGNpZTJhZGUxZWo?oc=5",
-      "published": "Mon, 28 Dec 2026 08:51:29 GMT"
+      "title": "[마켓라이브]12월 30일 증시 - 한국경제",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10SVdkYy1hWEVsaVlaOUxtLUlSOWhxczFldncwd3RfSDZtdlUtWXRtc1hUS0JWQVhob2x3UVVFb3lWMzEwYl9PUmN2ZFZKeUtPMFJWdlI0Y09GQQ?oc=5",
+      "published": "Tue, 29 Dec 2026 22:57:53 GMT"
     },
     {
-      "title": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발 - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuU1QwZGFxMlh3VXlGcG9XS2s3Z205TEVFSkVPb2JEdVVnQlVPOXJiMGRTX2RTMWhPWjNZNmplVUpZaHcxRHVzY2dLTXB4OW5Lb1pmRFltSzhwVVnSAWBBVV95cUxNR3U3Z2FBM2ZVckFXZ01yWllEVW1YYUt6bXRDSk44c0tPMW16aE0zSHlvME9ZdGYzdTZvUENFQjlBOENPLVBObFhYa0M1QkVxOEtlYmR6TGFpcEtVSXNSQlo?oc=5",
-      "published": "Mon, 28 Dec 2026 14:55:31 GMT"
+      "title": "[2027 신년기획] 경제규모 韓 절반인데 시총은 1.2배 대만...AI로 벌고 배당으로 키웠다 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XVWZOR3dRbHRibmZYV0lpXzZjenZjNHhNdUJhNHo4Uk00RWxBalhRX1pGUDRzdTd0clBubXBIOVlVRF93UExBTkw5aFk2NDh2SUE?oc=5",
+      "published": "Tue, 29 Dec 2026 15:24:27 GMT"
     },
     {
-      "title": "[도쿄환시] 달러-엔 상승…BOJ 추가 금리인상 신중론 - 연합인포맥스",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94c3FMNHlTeDRucFhtZ1V2bFNvTGRzc1QzMVZOZkRTVjJhMnV1bHY5c1kyUFVWcFVEc0ZjcHVvalhPSERsa1FTVlQyRGpoZ2RSb1hkd29kSWViVFN6blVWR012MmhPOWJ1VmxrRUozYnU?oc=5",
-      "published": "Mon, 28 Dec 2026 06:46:52 GMT"
+      "title": "뉴욕증시, 국채금리 상승 속 혼조 출발 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIZXh1a01aTEk5Slp1bUozSE9BSGdCUW90TU9oaGVzVHFrQlJ3Smh5S1NTaDVveWFLWmIxVTlaa1RjdzQxQXZEREdwXzJ0aGRISHc?oc=5",
+      "published": "Tue, 29 Dec 2026 15:02:44 GMT"
     },
     {
-      "title": "[마켓라이브] 12월 29일 증시 - 한국경제",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wbnBkdGNIejJDRmcyNTN6alZHRE9aVmlVVm81UnVVMWNHRGtCcjBJNWZOQkEySE83Y0ZxMVNtNG9SM3JJdmU4aEJ4eFk3SEVNemlXb3VyV2VpQQ?oc=5",
-      "published": "Mon, 28 Dec 2026 22:50:06 GMT"
+      "title": "뉴욕증시 혼조 출발…美 10년물 금리 5% 넘고 반도체주 약세 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZFRWc1NwN21LSzFnN2RWblVoSkxPczhWM3BXdnV0QS05RmVZQlFZeVRWVjhDT0NQZFF2YVIwWGhNUE1JTmhQb1hiQUpzUjlRS1lfVnFnZkRzTXlUU1RQN0NGY0docG1uR3U5QWR4RmptRlo4dFlKUDZnTFIxVm8zbEZFX3JDbE5JZlNBSWRXSWtNYjJZS1Vvd0dpdnNCUdIBsgFBVV95cUxQU1lEYk9TRk1TZHhRUU1Kd3NKWng0Y0tZUXhkTl9jc2xSUzhCMDRmMjlDT2taTTNVa0VJTzdVbWJ4amRlMnhyaHphQkVkaXdBR1Z6Nm1QZlJ0MDJUdl9VeFpZN3RoNjhEQUd3b1hNempjYnp1T0RqOFY4OGVCOTV1Q0xTR0N2d1piUGhGRm5lX2VzWHhZN3RuOURfX1NiT2UweElOYjFwSkhLaWNXZXpQc2dR?oc=5",
+      "published": "Tue, 29 Dec 2026 16:25:00 GMT"
     },
     {
-      "title": "국고채 금리, 증시 조정·외인 선물 매수에도 대체로 상승(종합) - 연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HTlgyNXBSRTYyX0hyTzIwSV96YlFnN3ZidjVGcjhBNkVheTFlVDlJSHVHbzEtanJVbjdlQmtZNXhMeU9UYS10V1F5WFJzdG9IdnFya2tIMC0xVms?oc=5",
-      "published": "Mon, 28 Dec 2026 07:53:34 GMT"
+      "title": "격변하는 쇼핑 패러다임···고객 뒤 ‘AI 취향’까지 맞춰야 산다[경제밥도둑] - 경향신문",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16Z2FPN0ZIb2Z0azQzaXdST3ZYdXdnVTRGNW5tRWhaekhGVnR2dk5aRkhYRFRxdjBVaHlWNi1RN3ZGMVJVUlZ2aUJkS05VOEl0bDJ2d05ONWJpUdIBX0FVX3lxTFBIMk9EMXhsVmdLVm1ZTjZ3akNYZXE2RXp0WHhxbWwzVWwwYUtOSlFHRFdmSEd1bmlSeW1OOWVQc1puLWRIQkVKbTZMYW82bm1LbVZJTk5oM3BKd01Sblgw?oc=5",
+      "published": "Tue, 29 Dec 2026 22:00:00 GMT"
     },
     {
-      "title": "플랫폼 경제, 심화편 - KDI 경제교육정보센터",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMDJmcGl2LVlOZEY3cXVoUmhDcUFvd3RvX195bTM5RjFPaFBsUnhWaWxfOE5YVGVUOEd2Y2JmZXJzeVpTNjhxQ1ZlS01VdFl0ZUQ2aDBlaEhIdVpudGpWaXNGb1EtMDVleU9XY1JMNzJGV0dEdHNVYjEwNXhMVmNldFBQRmxERFN6UlZoOVVTYjJSWUVVSXVXUg?oc=5",
-      "published": "Mon, 28 Dec 2026 08:33:54 GMT"
+      "title": "[사계절 스키장] ③ 스키장이 살아야 지역경제도 산다(끝) - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCZVFRYk81NHZab2VBQkJRY2ZWTnlDZGpIYnV6MExYVThkM2E2bjFMTklNdk82R0FjUDFMc3FJbUktY2VMd0RtaVdfX0RrcWREZVE?oc=5",
+      "published": "Tue, 29 Dec 2026 22:00:04 GMT"
     },
     {
-      "title": "뉴욕증시, 기술주 약세·美쿠바 공습여파에 하락…나스닥 0.4%↓ - 매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EcXA0NE1WVC1TaU5yanRmeGdJS25tNFRCakRMZWVJaHZtVDMwQkxPMGNQTElhNEU5c0NSU2drdEJNUEJxYXpBWlBtTlZwUTZOYmc?oc=5",
-      "published": "Mon, 28 Dec 2026 21:18:22 GMT"
+      "title": "[뉴욕증시] 국채 금리 급등·제미나이 코드 해킹…3대 지수 이틀째 하락 - 글로벌이코노믹",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYTJmSDl2RWMzdXowYUFyZmo1UXRZYUlNc0NwSllPYnU0QVBaZ1FjWjJMQmhIbkdET2ZPMTFDU2FMTnBFX3M0TEpoY1o3UVZvdThKR05oc0M0d25KTHlfdjdyMTR1SVJYWnNvX2oyWGdBUXlfWGdqRVExMlNZZmhOcEl3?oc=5",
+      "published": "Tue, 29 Dec 2026 21:36:05 GMT"
     },
     {
-      "title": "한국 증시 PBR ‘역사적 저점’ 도달… 지금은 ‘매수’ 관점으로 접근할 때 - 주간동아",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vUUZRUmdxcElOM2JRVi13VUwyRTRpbng5Z2ZfLVp0WDU5Z1hycjcyWWlTUFdTT29LaEVJb3daZXBsQWhJSVVXZWFqX2NlUzlrN0JqaHVnaWFiTngwNS1FeEo0R3M?oc=5",
-      "published": "Mon, 28 Dec 2026 22:00:02 GMT"
+      "title": "[1230개장체크] 美 증시, 구글 제미나이 코드 탈취 악재·국채금리 상승에 3대 지수 하락 마감 - 인포스탁데일리",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tMEs3Q1VmZDczQ1dEdWFnVjIwd0NmaVR0NUMyclVPdXZPcVpTbzZNSnpBSncyd3d4Ri1aeGRmeWJLbGlsQTEzTXBJT2o1akxUQWJFMXJHVlpNbDhkZGctT09HX3lzcEZyT1FVaGp6ZDY5V1IxbUE?oc=5",
+      "published": "Tue, 29 Dec 2026 22:57:38 GMT"
     }
   ]
 }
